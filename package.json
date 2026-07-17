@@ -1,0 +1,10 @@
+{
+  "name": "birthday-wishes",
+  "version": "1.0.0",
+  "description": "Interactive 3D Birthday Wishes website using HTML, JS, CSS, and Three.js",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y http-server . -p 3000"
+  },
+  "dependencies": {}
+}
